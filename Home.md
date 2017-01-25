@@ -1,7 +1,10 @@
 VSTOによるアドイン  
 
 JANの入ったセルを選択してアドイン「商品情報取得」ボタンでAmazon Advertising APIのSearchItemを実行。
-XMLから
+XMLから下記の項目をパース
+
+* ASIN
+* 商品名
 
 ## API呼び出し
 [スクラッチパッド](http://webservices.amazon.co.jp/scratchpad/index.html)
@@ -16,6 +19,7 @@ XMLから
 [[Amazon][Product Advertising API]SearchIndexとBrowseNode一覧](http://d.hatena.ne.jp/takeR/20140804/1407126274)
 
 | SearchIndex|ブラウズノード名|ブラウズノードID |
+| --- | --- | --- |
 | Apparel|服＆ファッション小物|352484011 |
 | Appliances|大型家電|2277724051 |
 | Automotive|カー＆バイク用品|2017304051 |
@@ -33,5 +37,7 @@ XMLから
 
 
 ## HTMLでスクレイピングする場合
+
 https://www.amazon.co.jp/dp/B0020FRPVA/
+
 ASINからURLを生成して、HTMLを解析できるライブラリをつかう。

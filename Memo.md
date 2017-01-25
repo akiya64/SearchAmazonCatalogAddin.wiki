@@ -5,17 +5,41 @@ XMLから下記の項目をパースして、右隣のセルへ書き込み。
 
 * ASIN
 * 商品名
+* 商品使用
+* 商品の説明
+* 商品画像LargeURL
 
 ## API呼び出し
 [スクラッチパッド](http://webservices.amazon.co.jp/scratchpad/index.html)  
-アイテムサーチのパラメターとXMLの確認ができる。
+アイテムサーチのパラメターと返ってくるXMLの確認ができる。
+
+### 別途 Amazonのアカウントで取得
 
 * Associate Tag
 * Access Key ID
 * Secret Access Key
 
+場合によっては
 
-### サーチインデックス
+### APIへの問合せ内容
+* SearchIndex
+* Keywords
+* ResponseGroup
+
+### SignedURLを生成
+さらに
+
+* TimeStamp
+* Signature
+
+を付与してURLエスケープしたURLを生成して、リクエストを投げる。
+
+SinedURLにするためのC#ヘルパークラスが用意されているので、丸ごと利用している。  
+[[C#] Amazon Product Advertising API の利用（REST サンプルコードの修正） プロ生](http://pronama.azurewebsites.net/2014/05/23/csharp-amazon-product-advertising-api-rest-sample-code-modified/)  
+[Product Advertising API Signed Requests Sample Code - C# REST/QUERY Amazon](https://aws.amazon.com/code/Product-Advertising-API/2480)
+
+
+#### サーチインデックス
 [[Amazon][Product Advertising API]SearchIndexとBrowseNode一覧](http://d.hatena.ne.jp/takeR/20140804/1407126274)
 
 | SearchIndex|ブラウズノード名|ブラウズノードID |

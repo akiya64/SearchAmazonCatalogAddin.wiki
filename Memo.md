@@ -1,21 +1,21 @@
-VSTOによるアドイン  
+VSTOによるExcelアドイン  
 
 JANの入ったセルを選択してアドイン「商品情報取得」ボタンでAmazon Advertising APIのSearchItemを実行。
-XMLから下記の項目をパース
+XMLから下記の項目をパースして、右隣のセルへ書き込み。
 
 * ASIN
 * 商品名
 
 ## API呼び出し
-[スクラッチパッド](http://webservices.amazon.co.jp/scratchpad/index.html)
-アイテムサーチのパラメターとXMLのスクラッチができる。
+[スクラッチパッド](http://webservices.amazon.co.jp/scratchpad/index.html)  
+アイテムサーチのパラメターとXMLの確認ができる。
 
 * Associate Tag
 * Access Key ID
 * Secret Access Key
 
 
-サーチインデックス
+### サーチインデックス
 [[Amazon][Product Advertising API]SearchIndexとBrowseNode一覧](http://d.hatena.ne.jp/takeR/20140804/1407126274)
 
 | SearchIndex|ブラウズノード名|ブラウズノードID |
@@ -37,6 +37,8 @@ XMLから下記の項目をパース
 
 
 ## HTMLでスクレイピングする場合
+
+「商品の説明」項目がAPIで取得できない場合がある。HTMLをスクレイピングするしかないかも。
 
 https://www.amazon.co.jp/dp/B0020FRPVA/
 
